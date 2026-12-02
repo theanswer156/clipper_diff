@@ -1,0 +1,8 @@
+name,regime,cause,subject_paths,clip_paths,filtered_paths,no_area,no_width,yes_area,yes_width,offset_first_area,offset_first_width
+case_00_minimal,mm-scale (hand-minimized),chord-self-intersect,1,2,2,0,0,372650.5,1002.427117,0,0
+case_01,mm-scale,group-offset-switch,1,2,2,0,0,1.960423225e+11,93629.462,0,0
+case_02,mm-scale,other,1,1,1,0,0,327215.5,82920.79332,0,0
+case_03,layer,other,1,16,3,0,0,83597.5,3753.220237,0,0
+case_04,self-intersecting,group-offset-switch,1,3,2,0,0,1688064.5,628.8990604,0,0
+case_05,self-intersecting,orientation-flip,1,1,1,0,0,1443990.5,582.5888264,0,0
+case_06,random,group-offset-switch,1,4,3,0,0,91284.5,113.72595,0,0

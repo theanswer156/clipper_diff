@@ -1,0 +1,32 @@
+# clipper_diff case: diff() vs diff_clipped() with ApplySafetyOffset::Yes
+# 1 coordinate unit = 1 nm, 1 unit^2 = 1e-12 mm^2
+name case_05
+regime self-intersecting
+cause orientation-flip
+note safety=Yes symmetric difference area=1.44399e+06 unit^2 width=582.589 unit
+subject 1
+13
+1347 746
+1252 1261
+913 1446
+663 1211
+409 1615
+132 1272
+-99 1111
+105 781
+84 304
+174 -84
+679 -47
+1001 178
+1119 550
+clip 1
+9
+1323 1796
+-4047 -253
+2160 5299
+-461 -357
+-1033 -1931
+4924 -1446
+817 1638
+4568 5568
+3246 4108

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1896" height="510" viewBox="0 0 1896 510">
+  <rect width="100%" height="100%" fill="#fafafa"/>
+  <text x="8" y="16" font-family="sans-serif" font-size="14" fill="#111">case_02  [mm-scale]  cause=other  symmetric difference area=327216 unit^2, widest piece=82920.8 unit</text>
+  <g transform="translate(0,30)">
+    <clipPath id="panel1"><rect x="0" y="0" width="620" height="470"/></clipPath>
+    <rect x="0" y="0" width="620" height="470" fill="#ffffff" stroke="#d0d0d0"/>
+    <text x="8" y="-9" font-family="sans-serif" font-size="13" fill="#222">diff(subject, clip, safety=Yes)</text>
+    <g clip-path="url(#panel1)">
+    <path d="M444.53,252.33L332.76,10.00L104.00,101.55L71.67,212.14L10.00,321.93L53.56,439.89L290.26,460.00Z" fill="#ececec" fill-rule="nonzero" stroke="#8a8a8a" stroke-width="1"/>
+    <path d="M709.98,1265.60L668.79,1667.12L314.18,1513.33L296.55,1242.68L-219.73,1237.25L-179.84,545.56L86.26,68.24L654.27,228.10L933.47,750.35L1311.59,1093.13Z" fill="rgba(205,60,60,0.30)" fill-rule="nonzero" stroke="rgba(170,40,40,0.75)" stroke-width="0.8"/>
+    <path d="M332.76,10.00L145.53,84.93L400.40,156.66Z" fill="rgba(45,90,200,0.55)" fill-rule="nonzero" stroke="#1d3f96" stroke-width="1"/>
+    </g>
+  </g>
+  <g transform="translate(638,30)">
+    <clipPath id="panel2"><rect x="0" y="0" width="620" height="470"/></clipPath>
+    <rect x="0" y="0" width="620" height="470" fill="#ffffff" stroke="#d0d0d0"/>
+    <text x="8" y="-9" font-family="sans-serif" font-size="13" fill="#222">diff_clipped(subject, clip, safety=Yes)</text>
+    <g clip-path="url(#panel2)">
+    <path d="M444.53,252.33L332.76,10.00L104.00,101.55L71.67,212.14L10.00,321.93L53.56,439.89L290.26,460.00Z" fill="#ececec" fill-rule="nonzero" stroke="#8a8a8a" stroke-width="1"/>
+    <path d="M709.98,1265.60L668.79,1667.12L314.18,1513.33L296.55,1242.68L-219.73,1237.25L-179.84,545.56L86.26,68.24L654.27,228.10L933.47,750.35L1311.59,1093.13Z" fill="rgba(205,60,60,0.30)" fill-rule="nonzero" stroke="rgba(170,40,40,0.75)" stroke-width="0.8"/>
+    <path d="M332.76,10.00L145.53,84.93L400.40,156.66Z" fill="rgba(45,90,200,0.55)" fill-rule="nonzero" stroke="#1d3f96" stroke-width="1"/>
+    </g>
+  </g>
+  <g transform="translate(1276,30)">
+    <clipPath id="panel3"><rect x="0" y="0" width="620" height="470"/></clipPath>
+    <rect x="0" y="0" width="620" height="470" fill="#ffffff" stroke="#d0d0d0"/>
+    <text x="8" y="-9" font-family="sans-serif" font-size="13" fill="#222">only in diff (green) / only in diff_clipped (orange)</text>
+    <g clip-path="url(#panel3)">
+    <path d="M444.53,252.33L332.76,10.00L104.00,101.55L71.67,212.14L10.00,321.93L53.56,439.89L290.26,460.00Z" fill="none" fill-rule="nonzero" stroke="#8a8a8a" stroke-width="1"/>
+    <path d="M332.76,10.00L145.53,84.93L400.40,156.66ZM145.53,84.93L332.76,10.00L400.40,156.66Z" fill="rgba(230,130,20,0.65)" fill-rule="nonzero" stroke="#a35b00" stroke-width="1"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+# clipper_diff case: diff() vs diff_clipped() with ApplySafetyOffset::Yes
+# 1 coordinate unit = 1 nm, 1 unit^2 = 1e-12 mm^2
+name case_02
+regime mm-scale
+cause other
+note safety=Yes symmetric difference area=327216 unit^2 width=82920.8 unit
+subject 1
+7
+256370 131616
+77446 519543
+-288747 372989
+-340498 195966
+-439224 20211
+-369491 -168625
+9417 -200814
+clip 1
+10
+681293 -1490410
+615365 -2133161
+47698 -1886981
+19482 -1453722
+-806970 -1445036
+-743120 -337778
+-317144 426310
+592117 170405
+1039060 -665607
+1644358 -1214330

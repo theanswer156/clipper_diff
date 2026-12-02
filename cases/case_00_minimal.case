@@ -1,0 +1,27 @@
+# clipper_diff case: diff() vs diff_clipped() with ApplySafetyOffset::Yes
+# 1 coordinate unit = 1 nm, 1 unit^2 = 1e-12 mm^2
+# Hand-minimized: a quadrilateral subject and two clip polygons. With safety=No the two
+# functions return the same polygons; with safety=Yes they differ, because the bbox filter
+# turns the first clip polygon into a self-intersecting one (its closing chord crosses an
+# edge) and the safety offset of that path is then not the offset of the original path.
+name case_00_minimal
+regime mm-scale (hand-minimized)
+cause chord-self-intersect
+note safety=No difference=0; safety=Yes area=372650.5 unit^2 width=1002.427 unit
+subject 1
+4
+408999 873045
+503120 681119
+287473 442049
+980615 449299
+clip 2
+5
+-788832 32860
+-145850 939556
+19703 867647
+-922302 328968
+737412 492629
+3
+887854 952206
+-191595 763021
+1284046 282351

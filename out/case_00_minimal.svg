@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1896" height="510" viewBox="0 0 1896 510">
+  <rect width="100%" height="100%" fill="#fafafa"/>
+  <text x="8" y="16" font-family="sans-serif" font-size="14" fill="#111">case_00_minimal  [mm-scale (hand-minimized)]  cause=chord-self-intersect  symmetric difference area=372650 unit^2, widest piece=1002.43 unit</text>
+  <g transform="translate(0,30)">
+    <clipPath id="panel1"><rect x="0" y="0" width="620" height="470"/></clipPath>
+    <rect x="0" y="0" width="620" height="470" fill="#ffffff" stroke="#d0d0d0"/>
+    <text x="8" y="-9" font-family="sans-serif" font-size="13" fill="#222">diff(subject, clip, safety=Yes)</text>
+    <g clip-path="url(#panel1)">
+    <path d="M115.20,86.92L196.67,253.06L10.00,460.00L610.00,453.72Z" fill="#ececec" fill-rule="nonzero" stroke="#8a8a8a" stroke-width="1"/>
+    <path d="M-921.67,814.20L-365.09,29.35L-221.79,91.59L-1037.21,557.89L399.48,416.22ZM529.70,18.40L-404.69,182.16L872.66,598.24Z" fill="rgba(205,60,60,0.30)" fill-rule="nonzero" stroke="rgba(170,40,40,0.75)" stroke-width="0.8"/>
+    <path d="M119.68,90.25L115.20,86.92L117.05,90.71ZM434.60,455.56L354.96,429.62L399.39,416.23L333.75,422.71L109.52,349.67L15.31,454.11L333.75,422.71L354.96,429.62L262.89,457.36Z" fill="rgba(45,90,200,0.55)" fill-rule="nonzero" stroke="#1d3f96" stroke-width="1"/>
+    </g>
+  </g>
+  <g transform="translate(638,30)">
+    <clipPath id="panel2"><rect x="0" y="0" width="620" height="470"/></clipPath>
+    <rect x="0" y="0" width="620" height="470" fill="#ffffff" stroke="#d0d0d0"/>
+    <text x="8" y="-9" font-family="sans-serif" font-size="13" fill="#222">diff_clipped(subject, clip, safety=Yes)</text>
+    <g clip-path="url(#panel2)">
+    <path d="M115.20,86.92L196.67,253.06L10.00,460.00L610.00,453.72Z" fill="#ececec" fill-rule="nonzero" stroke="#8a8a8a" stroke-width="1"/>
+    <path d="M-921.67,814.20L-365.09,29.35L-221.79,91.59L-1037.21,557.89L399.48,416.22ZM529.70,18.40L-404.69,182.16L872.66,598.24Z" fill="rgba(205,60,60,0.30)" fill-rule="nonzero" stroke="rgba(170,40,40,0.75)" stroke-width="0.8"/>
+    <path d="M119.68,90.25L115.20,86.92L117.05,90.71ZM434.60,455.56L354.96,429.62L399.39,416.23L333.75,422.71L109.52,349.67L15.31,454.11L333.75,422.71L354.96,429.62L262.89,457.36Z" fill="rgba(45,90,200,0.55)" fill-rule="nonzero" stroke="#1d3f96" stroke-width="1"/>
+    </g>
+  </g>
+  <g transform="translate(1276,30)">
+    <clipPath id="panel3"><rect x="0" y="0" width="620" height="470"/></clipPath>
+    <rect x="0" y="0" width="620" height="470" fill="#ffffff" stroke="#d0d0d0"/>
+    <text x="8" y="-9" font-family="sans-serif" font-size="13" fill="#222">only in diff (green) / only in diff_clipped (orange)</text>
+    <g clip-path="url(#panel3)">
+    <path d="M115.20,86.92L196.67,253.06L10.00,460.00L610.00,453.72Z" fill="none" fill-rule="nonzero" stroke="#8a8a8a" stroke-width="1"/>
+    <path d="M119.68,90.25L115.20,86.92L117.05,90.71ZM115.20,86.92L119.68,90.25L117.05,90.71ZM333.75,422.71L333.75,422.71L15.31,454.11L15.31,454.11Z" fill="rgba(20,140,80,0.65)" fill-rule="nonzero" stroke="#0c6b3c" stroke-width="1"/>
+    </g>
+  </g>
+</svg>
